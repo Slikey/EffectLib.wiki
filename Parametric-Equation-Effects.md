@@ -13,7 +13,7 @@ An example config of a rising swirl is shown below:
                 particles: 20
                 cycle: true
 
-"t" is the variable for the steps (by default, 1 step per minecraft tick). It starts at 0 and increments until hitting the value o particles. If cycle is set to true, the effect sets t back to 0 and starts the effect over and over until hitting the duration time. 
+"t" is the variable for the steps (by default, 1 step per minecraft tick). It starts at 0 and increments until hitting the value of particles (20). If cycle is set to true, the effect sets t back to 0 and starts the effect over and over until hitting the duration time. 
 
 Per each tick, the values of x, y, and z are determined through the three equations, producing a curve in 3D minecraft space.
 

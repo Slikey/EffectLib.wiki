@@ -40,25 +40,25 @@ Each step of the first set of equations are considered iterations while the seco
 
 ## Parameters: 
 
-particles - The limit for t to 'count' up to.
-particles2 - Same as particles except for the second set of parametric surfaces equations.
-cycle - Whether or not to loop the effect when t reaches the particles limit.
-xEquation - The equation for the first x variable
-yEquation - The equation for the first y variable
-zEquation - The equation for the first z variable
-x2Equation - The equation for the second x variable
-y2Equation - The equation for the second y variable
-z2Equation - The equation for the second z variable
-duration - Time (in ms) for effect to last
+* particles - The limit for t to 'count' up to.
+* particles2 - Same as particles except for the second set of parametric surfaces equations.
+* cycle - Whether or not to loop the effect when t reaches the particles limit.
+* xEquation - The equation for the first x variable
+* yEquation - The equation for the first y variable
+* zEquation - The equation for the first z variable
+* x2Equation - The equation for the second x variable
+* y2Equation - The equation for the second y variable
+* z2Equation - The equation for the second z variable
+* duration - Time (in ms) for effect to last
 
 ## Variables:
 
-t - Iterations
-t2 - Sub-iterations
-p - The value of particles
-p2 - The value of particles
+* t - Iterations
+* t2 - Sub-iterations
+* p - The value of particles
+* p2 - The value of particles
 
 ## Helpful Resources:
 
-[Desmos](https://www.desmos.com/) - A helpful online grapher 
-[exp4j](http://www.objecthunter.net/exp4j/index.html) - The equation parse use, contains the different functions capable.
+* [Desmos](https://www.desmos.com/) - A helpful online grapher 
+* [exp4j](http://www.objecthunter.net/exp4j/index.html) - The equation parse use, contains the different functions capable.

@@ -1,3 +1,5 @@
-Welcome to the EffectLib wiki!
+# EffectLib
 
-TODO: Content!
+[Parametric Equations](Parametric Equations)
+
+TODO: Add more content!

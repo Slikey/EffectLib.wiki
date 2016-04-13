@@ -56,9 +56,9 @@ Each step of the first set of equations are considered iterations while the seco
 * t - Iterations
 * t2 - Sub-iterations
 * p - The value of particles
-* p2 - The value of particles
+* p2 - The value of particles2
 
 ## Helpful Resources:
 
 * [Desmos](https://www.desmos.com/) - A helpful online grapher 
-* [exp4j](http://www.objecthunter.net/exp4j/index.html) - The equation parse use, contains the different functions capable.
+* [exp4j](http://www.objecthunter.net/exp4j/index.html) - The equation parser used, contains the different functions capable.
